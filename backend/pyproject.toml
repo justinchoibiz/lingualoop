@@ -1,0 +1,14 @@
+[project]
+name = "lingualoop-backend"
+version = "0.1.0"
+description = "LinguaLoop backend (FastAPI, Hexagonal Architecture)"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lingualoop_backend*"]
+
+[build-system]
+requires = ["setuptools>=68.0.0", "wheel"]
+build-backend = "setuptools.build_meta"

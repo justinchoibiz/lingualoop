@@ -1,9 +1,6 @@
 ---
-description:
-globs:
-alwaysApply: false
+alwaysApply: true
 ---
-
 # LinguaLoop Project Description
 
 ## 1. Project Vision

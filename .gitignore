@@ -1,0 +1,92 @@
+# ---- General ----
+.DS_Store
+Thumbs.db
+*.log
+logs/
+.cache/
+.tmp/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# ---- Node / Next.js ----
+node_modules/
+.next/
+.next/cache/
+dist/
+out/
+coverage/
+.vercel/
+.sentryclirc
+*.tsbuildinfo
+
+# Build artifacts
+frontend/.turbo/
+
+# ---- Python / FastAPI ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build
+build/
+develop-eggs/
+dist/
+downloads/
+egss/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Django/Flask/Starlette instances (generic)
+instance/
+
+# SQLite databases (local dev)
+*.sqlite3
+
+# Alembic cache
+alembic/*-tmp
+
+# ---- OS / Misc ----
+Icon?
+
+# ---- Project specific ----
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*

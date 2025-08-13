@@ -37,6 +37,38 @@ frontend/
     └── hooks/              # Custom React hooks (e.g., useWebSocket, useAuth)
 ```
 
+### **2. UI/CSS 규칙**
+
+1. 파운데이션 (Foundation & Styling)
+    - 스타일링 프레임워크: Tailwind CSS
+    - UI 컴포넌트 기반 (접근성): Radix UI Primitives
+    - 범용 UI 컴포M포넌트 셋: Shadcn/UI
+    - 헤드리스 UI 컴포넌트: Headless UI
+2. 사용자 입력 및 폼 (User Input & Forms)
+    - 폼 상태 관리/검증: React Hook Form & Zod
+    - 파일 업로드 UI: React-Dropzone
+    - 날짜 선택: react-day-picker
+    - 리치 텍스트 에디터: Tiptap
+    - 커맨드 메뉴 (명령 팔레트): CMDK
+3. 데이터 표시 및 시각화 (Data Display & Visualization)
+    - 고급 데이터 테이블: TanStack Table
+    - 데이터 시각화 (차트): Recharts
+    - 대용량 리스트 렌더링 (가상화): TanStack Virtual
+    - 이미지 최적화: Next.js Image
+4. 사용자 피드백 및 상호작용 (User Feedback & Interaction)
+    - UI 애니메이션: Framer Motion
+    - 데이터 로딩 상태: Skeleton UI
+    - 토스트 알림: React-Hot-Toast
+    - 아이콘: Lucide-React
+5. 고급 및 특수 컴포넌트 (Advanced & Specialized Components)
+    - 캐러셀 (슬라이더): Swiper.js
+    - 드래그 앤 드롭: Dnd Kit
+    - 팝오버/툴팁 위치 계산: Floating UI
+    - 다국어: i18next
+6. 전역 기능 및 상태 (Global Features & State)
+    - 다국어 (i18n): next-intl
+    - 테마 및 다크 모드: next-themes
+
 -----
 
 ## 📊 Global Data Management
@@ -118,6 +150,7 @@ export const useThemeStore = create<ThemeState>()(
 ```
 
 -----
+
 
 ## 🔔 Real-Time Features
 
